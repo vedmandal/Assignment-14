@@ -1,0 +1,31 @@
+.counter-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.counter-value {
+  font-size: 60px;
+  margin: 20px 0;
+  color: #b67127;
+}
+
+.button-group button {
+  margin: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #2196F3;
+  color: rgb(39, 31, 31);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button-group button:hover {
+  background-color: #73083a;
+}
+
+.button-group button:active {
+  transform: scale(0.95);
+}
